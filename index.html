@@ -77,6 +77,28 @@
         text-transform: uppercase;
         margin-top: auto;
       }
+
+      /* Стили для блока с тестовым доступом */
+      .credentials {
+        background: rgba(0, 229, 255, 0.1);
+        border: 1px dashed #00e5ff;
+        border-radius: 8px;
+        padding: 12px;
+        margin-top: 12px;
+        font-size: 13px;
+        color: #e8e6f0;
+      }
+      .credentials b {
+        color: #00e5ff;
+      }
+      .credentials span {
+        display: block;
+        margin-top: 4px;
+        font-family: monospace;
+        background: rgba(0, 0, 0, 0.3);
+        padding: 4px 8px;
+        border-radius: 4px;
+      }
     </style>
   </head>
   <body>
@@ -87,6 +109,27 @@
       </p>
 
       <div class="grid">
+        <a
+          href="https://autopro.cynet.lol:8443/login"
+          target="_blank"
+          class="card"
+          style="border-color: #00e5ff"
+        >
+          <div class="icon">🚗</div>
+          <h3>AutoPro (CRM + ERP)</h3>
+          <p>
+            Система управления автосервисом: 3 кабинета (клиент, сотрудник,
+            админ), база данных, аналитика.
+          </p>
+          <div class="tech">Node.js · Express · MariaDB · AI-assisted</div>
+
+          <div class="credentials">
+            <b>Тестовый доступ (режим демо):</b>
+            <span>Логин: primer@mail.ru</span>
+            <span>Пароль: qwerty1234</span>
+          </div>
+        </a>
+
         <a href="./fpvs-rme/" class="card">
           <div class="icon">🏐</div>
           <h3>ФПВС РМЭ</h3>
